@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Iniciar Sesión - Tienda Virtual{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-12 col-sm-10 col-md-8 col-lg-5">
+        <div class="card shadow-sm p-4" style="border-radius: 12px;">
+            <h2 class="text-center mb-4" style="color:#6A1B9A;">Iniciar Sesión</h2>
+
+            {% if error %}
+            <div class="alert alert-danger text-center">{{ error }}</div>
+            {% endif %}
+
+            <form action="{{ url_for('login') }}" method="POST">
+                <div class="mb-3">
+                    <label for="correo" class="form-label">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="contrasena" class="form-label">Contraseña</label>
+                    <input type="password" id="contrasena" name="contrasena" class="form-control" required>
+                </div>
+
+                <div class="d-grid mb-3">
+                    <button type="submit" class="btn" style="background-color:#6A1B9A; color:#fff;">Entrar</button>
+                </div>
+
+                <div class="text-center">
+                    <small>¿No tienes cuenta? <a href="{{ url_for('registro') }}">Regístrate</a></small>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

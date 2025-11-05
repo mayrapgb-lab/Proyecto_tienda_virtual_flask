@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="text-center">
+    <h1 class="text-primary mb-4">Bienvenida a la Tienda Virtual</h1>
+    <p class="lead">Explora nuestros productos artesanales hechos con amor 💖</p>
+</div>
+
+<h2 class="text-center my-4">Productos destacados</h2>
+<div class="row">
+    {% for p in productos %}
+    <div class="col-md-4 mb-3">
+        <div class="card shadow-sm">
+            <div class="card-body text-center">
+                <h5 class="card-title">{{ p.nombre }}</h5>
+                <p class="card-text text-muted">${{ p.precio }}</p>
+                <a href="#" class="btn btn-primary">Comprar</a>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}
