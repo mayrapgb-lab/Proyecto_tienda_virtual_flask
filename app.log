@@ -1,17 +1,17 @@
-2025-11-05 12:00:19,625 [INFO] Iniciando la aplicación Flask en modo desarrollo...
+2025-11-05 12:00:19,625 [INFO] Iniciando la aplicaciï¿½n Flask en modo desarrollo...
 2025-11-05 12:00:19,666 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
  * Running on http://127.0.0.1:5000
 2025-11-05 12:00:19,666 [INFO] [33mPress CTRL+C to quit[0m
 2025-11-05 12:00:19,668 [INFO]  * Restarting with stat
-2025-11-05 12:00:20,083 [INFO] Iniciando la aplicación Flask en modo desarrollo...
+2025-11-05 12:00:20,083 [INFO] Iniciando la aplicaciï¿½n Flask en modo desarrollo...
 2025-11-05 12:00:20,107 [WARNING]  * Debugger is active!
 2025-11-05 12:00:20,110 [INFO]  * Debugger PIN: 704-467-324
-2025-11-05 12:00:23,692 [INFO] Página principal visitada
+2025-11-05 12:00:23,692 [INFO] Pï¿½gina principal visitada
 2025-11-05 12:00:23,722 [INFO] 127.0.0.1 - - [05/Nov/2025 12:00:23] "GET / HTTP/1.1" 200 -
 2025-11-05 12:00:23,866 [INFO] 127.0.0.1 - - [05/Nov/2025 12:00:23] "GET /static/css/estilos.css HTTP/1.1" 200 -
 2025-11-05 12:17:19,214 [INFO] 127.0.0.1 - - [05/Nov/2025 12:17:19] "[33mGET /xxxx HTTP/1.1[0m" 404 -
 2025-11-05 12:17:19,417 [INFO] 127.0.0.1 - - [05/Nov/2025 12:17:19] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
-2025-11-05 12:17:27,583 [INFO] Página principal visitada
+2025-11-05 12:17:27,583 [INFO] Pï¿½gina principal visitada
 2025-11-05 12:17:27,585 [INFO] 127.0.0.1 - - [05/Nov/2025 12:17:27] "GET / HTTP/1.1" 200 -
 2025-11-05 12:17:27,634 [INFO] 127.0.0.1 - - [05/Nov/2025 12:17:27] "[36mGET /static/css/estilos.css HTTP/1.1[0m" 304 -
 2025-11-05 12:20:52,757 [INFO] 127.0.0.1 - - [05/Nov/2025 12:20:52] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -

@@ -1,6 +1,6 @@
 # ------------------------------------------------------------
 # Proyecto: Tienda Virtual con Flask
-# Autor: Lina G.
+# Autor: Lina Bonilla.
 # Fecha: Noviembre 2025
 # ------------------------------------------------------------
 """
